@@ -16,7 +16,7 @@ PLACE_ID = 13358463560
 # 2) Easier: paste your new webhook between the quotes below.
 WEBHOOK_URL = os.getenv("DISCORD_WEBHOOK_URL", "").strip()
 
-RIFT_INTERVAL = 90 * 60
+RIFT_INTERVAL = 120 * 60
 CHECK_DELAY = 180
 RIFT_WINDOW = 5 * 60
 RIFT_GRACE_AFTER = 0
