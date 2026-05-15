@@ -208,7 +208,7 @@ def build_rift_embed(server_id, rift_time, age, players, mode, target_epoch):
         target_time = format_time(age + rift_time)
         countdown = f"<t:{target_epoch}:R>"
         exact_time = f"<t:{target_epoch}:T>"
-        description = "This server is the closest tracked Rift window."
+        description = "This server is the closest tracked Bosses window."
     else:
         target_time = format_time(age - rift_time)
         countdown = "active now"
@@ -262,7 +262,7 @@ def build_rift_embed(server_id, rift_time, age, players, mode, target_epoch):
             },
         ],
         "footer": {
-            "text": "Rift Tracker Bot",
+            "text": "Boss Tracker Bot",
         },
     }
 
@@ -354,7 +354,7 @@ def run_bot():
 
             if embeds:
                 payload = {
-                    "content": "@everyone ⚡ Rift Incoming!",
+                    "content": "@everyone ⚡ Bosses Incoming!",
                     "allowed_mentions": {"parse": ["everyone"]},
                     "embeds": embeds,
                 }
